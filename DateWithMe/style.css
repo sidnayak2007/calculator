@@ -1,0 +1,1084 @@
+/* =====================================================
+   RESET
+===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(
+        135deg,
+        #FFE5F1,
+        #FCEBFF,
+        #FFEFF7
+    );
+
+    background-size:300% 300%;
+
+    animation:bgMove 15s ease infinite;
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px 20px;
+
+    overflow-x:hidden;
+
+    position:relative;
+
+}
+
+/* =====================================================
+   Animated Background
+===================================================== */
+
+@keyframes bgMove{
+
+    0%{
+        background-position:0% 50%;
+    }
+
+    50%{
+        background-position:100% 50%;
+    }
+
+    100%{
+        background-position:0% 50%;
+    }
+
+}
+
+/* =====================================================
+   Floating Hearts
+===================================================== */
+
+.hearts{
+
+    position:fixed;
+
+    inset:0;
+
+    overflow:hidden;
+
+    pointer-events:none;
+
+    z-index:0;
+
+}
+
+/* =====================================================
+   Main Card
+===================================================== */
+
+.card{
+
+    position:relative;
+
+    z-index:2;
+
+    width:100%;
+
+    max-width:720px;
+
+    background:rgba(255,255,255,.55);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:30px;
+
+    border:1px solid rgba(255,255,255,.6);
+
+    box-shadow:
+
+        0 20px 60px rgba(255,105,180,.18);
+
+    padding:50px;
+
+    animation:cardEnter .8s ease;
+
+}
+
+/* =====================================================
+   Card Animation
+===================================================== */
+
+@keyframes cardEnter{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* =====================================================
+   Heart
+===================================================== */
+
+.heart{
+
+    font-size:70px;
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+    animation:heartbeat 1.5s infinite;
+
+}
+
+@keyframes heartbeat{
+
+    0%,100%{
+
+        transform:scale(1);
+
+    }
+
+    50%{
+
+        transform:scale(1.12);
+
+    }
+
+}
+
+/* =====================================================
+   Typography
+===================================================== */
+
+h1{
+
+    text-align:center;
+
+    font-family:'Dancing Script',cursive;
+
+    color:#E6397E;
+
+    font-size:60px;
+
+    margin-bottom:10px;
+
+}
+
+.subtitle,
+#message{
+
+    text-align:center;
+
+    color:#666;
+
+    font-size:18px;
+
+    line-height:1.6;
+
+    margin-bottom:35px;
+
+}
+
+/* =====================================================
+   Landing Buttons
+===================================================== */
+
+.buttons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+button{
+
+    border:none;
+
+    border-radius:999px;
+
+    padding:16px 34px;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+#yesBtn{
+
+    background:#FF4F87;
+
+    color:white;
+
+    box-shadow:0 10px 25px rgba(255,79,135,.35);
+
+}
+
+#yesBtn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+#noBtn{
+
+    background:white;
+
+    color:#FF4F87;
+
+}
+
+#noBtn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* =====================================================
+   Inputs
+===================================================== */
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:16px;
+
+    border-radius:16px;
+
+    border:none;
+
+    outline:none;
+
+    background:white;
+
+    font-size:16px;
+
+    font-family:'Poppins',sans-serif;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+}
+
+textarea{
+
+    resize:none;
+
+    min-height:140px;
+
+}
+/* =====================================================
+   PLANNER PAGE
+===================================================== */
+
+.planner-card{
+
+    max-width:900px;
+
+}
+
+.planner-section{
+
+    margin-top:40px;
+
+}
+
+.planner-section h2{
+
+    font-size:24px;
+
+    color:#E6397E;
+
+    margin-bottom:18px;
+
+    font-weight:600;
+
+}
+
+/* =====================================================
+   DATE & TIME
+===================================================== */
+
+.input-row{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+
+}
+
+.input-box{
+
+    display:flex;
+
+    flex-direction:column;
+
+}
+
+.input-box label{
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+    color:#666;
+
+}
+
+/* =====================================================
+   PLACE CARDS
+===================================================== */
+
+.places-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+.place-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    padding:25px;
+
+    text-align:center;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    border:2px solid transparent;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+
+}
+
+.place-card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#FF4F87;
+
+    box-shadow:0 20px 35px rgba(255,79,135,.20);
+
+}
+
+.place-card .emoji{
+
+    font-size:42px;
+
+    margin-bottom:15px;
+
+}
+
+.place-card h3{
+
+    font-size:24px;
+
+    margin-bottom:8px;
+
+    color:#333;
+
+}
+
+.place-card p{
+
+    font-size:15px;
+
+    color:#777;
+
+    line-height:1.5;
+
+}
+
+/* Selected Place */
+
+.place-card.selected{
+
+    background:#FF4F87;
+
+    color:white;
+
+    border-color:#FF4F87;
+
+}
+
+.place-card.selected h3,
+.place-card.selected p{
+
+    color:white;
+
+}
+
+/* =====================================================
+   ACTIVITIES
+===================================================== */
+
+.activity-container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+}
+
+.activity{
+
+    background:white;
+
+    color:#444;
+
+    border-radius:999px;
+
+    padding:14px 22px;
+
+    font-size:15px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+}
+
+.activity:hover{
+
+    background:#FF4F87;
+
+    color:white;
+
+    transform:translateY(-3px);
+
+}
+
+.activity.selected{
+
+    background:#FF4F87;
+
+    color:white;
+
+}
+
+/* =====================================================
+   TEXTAREA
+===================================================== */
+
+textarea{
+
+    margin-top:5px;
+
+}
+
+/* =====================================================
+   CONTINUE BUTTON
+===================================================== */
+
+#continueBtn{
+
+    width:100%;
+
+    margin-top:45px;
+
+    padding:18px;
+
+    font-size:20px;
+
+    background:#FF4F87;
+
+    color:white;
+
+    border-radius:999px;
+
+    box-shadow:0 12px 28px rgba(255,79,135,.30);
+
+}
+
+#continueBtn:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 18px 35px rgba(255,79,135,.40);
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width:768px){
+
+    .card{
+
+        padding:35px 25px;
+
+    }
+
+    h1{
+
+        font-size:48px;
+
+    }
+
+    .input-row{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .places-grid{
+
+        grid-template-columns:1fr 1fr;
+
+    }
+
+}
+
+@media (max-width:520px){
+
+    .places-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .activity-container{
+
+        justify-content:center;
+
+    }
+
+    .planner-section h2{
+
+        text-align:center;
+
+    }
+
+}
+/* =======================================
+SUCCESS PAGE
+======================================= */
+
+.summary{
+
+    margin:35px 0;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.summary-item{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:18px 22px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+}
+
+.summary-item span{
+
+    color:#888;
+
+    font-weight:500;
+
+}
+
+.summary-item strong{
+
+    color:#E6397E;
+
+    text-align:right;
+
+}
+/* =====================================================
+   CINEMATIC INTRO
+===================================================== */
+
+#movieScene{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#0d0d0d;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-direction:column;
+
+    z-index:9999;
+
+    transition:1.5s;
+
+}
+
+/* Black movie bars */
+
+#movieScene::before,
+#movieScene::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    width:100%;
+
+    height:80px;
+
+    background:black;
+
+}
+
+#movieScene::before{
+
+    top:0;
+
+}
+
+#movieScene::after{
+
+    bottom:0;
+
+}
+
+/* Heart */
+
+#movieHeart{
+
+    font-size:80px;
+
+    margin-bottom:40px;
+
+    animation:heartbeat 1.5s infinite;
+
+}
+
+/* Movie Text */
+
+#movieText{
+
+    color:white;
+
+    font-size:42px;
+
+    font-weight:300;
+
+    text-align:center;
+
+    width:80%;
+
+    max-width:700px;
+
+    line-height:1.5;
+
+    transition:opacity .8s;
+
+}
+
+/* Hidden Summary */
+
+.hidden{
+
+    display:none;
+
+}
+
+/* Success Card */
+
+.success-card{
+
+    animation:cardEnter 1.2s ease;
+
+}
+
+/* Date Ticket */
+
+.date-ticket{
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.ticket-header{
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+}
+
+.ticket-header h2{
+
+    color:#E6397E;
+
+    margin-bottom:5px;
+
+}
+
+.ticket-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:15px 0;
+
+    border-bottom:1px solid #eee;
+
+}
+
+.ticket-row:last-child{
+
+    border-bottom:none;
+
+}
+
+/* Love Letter */
+
+.love-letter{
+
+    background:#fffaf4;
+
+    border-left:6px solid #FF4F87;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin-bottom:30px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+
+}
+
+.love-letter h2{
+
+    margin-bottom:15px;
+
+    color:#E6397E;
+
+}
+
+.love-letter p{
+
+    line-height:1.8;
+
+}
+
+/* Countdown */
+
+.countdown-card{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    margin-bottom:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+#countdown{
+
+    margin-top:15px;
+
+    font-size:28px;
+
+    color:#E6397E;
+
+    font-weight:700;
+
+    line-height:1.7;
+
+}
+
+/* Ending */
+
+.ending-message{
+
+    text-align:center;
+
+    margin:40px 0;
+
+}
+
+.ending-message h2{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:48px;
+
+    color:#E6397E;
+
+    line-height:1.4;
+
+}
+
+.ending-message span{
+
+    color:#FF4F87;
+
+}
+
+.ending-message p{
+
+    margin-top:20px;
+
+    color:#666;
+
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+    #movieText{
+
+        font-size:28px;
+
+    }
+
+    .ticket-row{
+
+        flex-direction:column;
+
+        gap:8px;
+
+    }
+
+    .ending-message h2{
+
+        font-size:34px;
+
+    }
+
+}
+/* ==========================================
+   Restart Overlay
+========================================== */
+
+#restartOverlay{
+
+    position:fixed;
+
+    inset:0;
+
+    background:#111;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    z-index:99999;
+
+    opacity:0;
+
+    transition:1s;
+
+}
+
+.restart-content{
+
+    text-align:center;
+
+    color:white;
+
+    animation:fadeUp 1s ease;
+
+}
+
+.restart-heart{
+
+    font-size:90px;
+
+    margin-bottom:25px;
+
+    animation:heartbeat 1.5s infinite;
+
+}
+
+.restart-content h2{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:52px;
+
+    font-weight:700;
+
+}
+
+@keyframes fadeUp{
+
+    from{
+
+        transform:translateY(40px);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:translateY(0);
+
+        opacity:1;
+
+    }
+
+}
+
+.restart-btn{
+
+    background:#ff4d88;
+
+    color:white;
+
+}
+
+.restart-btn:hover{
+
+    transform:translateY(-5px) scale(1.04);
+
+}
+.response-card{
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    margin:25px 0;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.response-card h2{
+
+    color:#ff4d88;
+
+    margin-bottom:15px;
+
+}
+
+.response-card p{
+
+    margin:10px 0;
+
+    line-height:1.6;
+
+}
+
+.response-card hr{
+
+    margin-top:20px;
+
+    border:none;
+
+    border-top:1px solid #eee;
+
+}
+.admin-link{
+
+    position:fixed;
+
+    bottom:15px;
+
+    right:20px;
+
+    font-size:12px;
+
+    color:rgba(255,255,255,.35);
+
+    text-decoration:none;
+
+    transition:.3s;
+
+    z-index:1000;
+
+}
+
+.admin-link:hover{
+
+    color:white;
+
+    opacity:1;
+
+}

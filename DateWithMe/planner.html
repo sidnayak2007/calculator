@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our First Date ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <div class="hearts"></div>
+
+    <div class="card planner-card">
+
+        <div class="heart">
+            ❤️
+        </div>
+
+        <h1>Our First Date</h1>
+
+        <p class="subtitle">
+            Let's plan a day we'll never forget ✨
+        </p>
+
+        <!-- Date & Time -->
+
+        <section class="planner-section">
+
+            <h2>📅 When should we meet?</h2>
+
+            <div class="input-row">
+
+                <div class="input-box">
+
+                    <label>Date</label>
+
+                    <input
+                        type="date"
+                        id="date">
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Time</label>
+
+                    <input
+                        type="time"
+                        id="time">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Places -->
+
+        <section class="planner-section">
+
+            <h2>📍 Pick our destination</h2>
+
+            <div class="places-grid">
+
+                <div class="place-card" data-place="Cafe">
+                    <div class="emoji">☕</div>
+                    <h3>Cafe</h3>
+                    <p>Coffee & endless conversations</p>
+                </div>
+
+                <div class="place-card" data-place="Movie">
+                    <div class="emoji">🎬</div>
+                    <h3>Movie</h3>
+                    <p>Popcorn and a great film</p>
+                </div>
+
+                <div class="place-card" data-place="Beach">
+                    <div class="emoji">🌊</div>
+                    <h3>Beach</h3>
+                    <p>Sunset and waves</p>
+                </div>
+
+                <div class="place-card" data-place="Ice Cream">
+                    <div class="emoji">🍦</div>
+                    <h3>Ice Cream</h3>
+                    <p>Sweet treats together</p>
+                </div>
+
+                <div class="place-card" data-place="Bowling">
+                    <div class="emoji">🎳</div>
+                    <h3>Bowling</h3>
+                    <p>Friendly competition</p>
+                </div>
+
+                <div class="place-card" data-place="Long Drive">
+                    <div class="emoji">🚗</div>
+                    <h3>Long Drive</h3>
+                    <p>Music and open roads</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Activities -->
+
+        <section class="planner-section">
+
+            <h2>✨ What should we do?</h2>
+
+            <div class="activity-container">
+
+                <button class="activity">☕ Coffee</button>
+
+                <button class="activity">🍕 Dinner</button>
+
+                <button class="activity">🍿 Movie</button>
+
+                <button class="activity">📸 Take Photos</button>
+
+                <button class="activity">🌅 Watch Sunset</button>
+
+                <button class="activity">🚶 Long Walk</button>
+
+                <button class="activity">🛍 Shopping</button>
+
+                <button class="activity">🎮 Arcade</button>
+
+                <button class="activity">🍦 Ice Cream</button>
+
+                <button class="activity">🎵 Listen to Music</button>
+
+            </div>
+
+        </section>
+
+        <!-- Note -->
+
+        <section class="planner-section">
+
+            <h2>💌 Leave me a little message</h2>
+
+            <textarea
+                id="note"
+                placeholder="Anything you'd like to tell me? ❤️"></textarea>
+
+        </section>
+
+        <!-- Continue -->
+
+        <button id="continueBtn">
+
+            Continue ❤️
+
+        </button>
+
+    </div>
+
+    <script type="module" src="planner.js"></script>
+
+</body>
+
+</html>
